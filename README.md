@@ -1,6 +1,3 @@
-Here is the content formatted for easy copying and pasting into GitHub, a project report, or a portfolio. 
-
----
 
 # PROJECT SAMAM (சமம்) - Equal & Transparent Queue Hub
 
